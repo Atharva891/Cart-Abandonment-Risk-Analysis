@@ -1,0 +1,1001 @@
+user_id,city,user_type,cart_value,delivery_fee,estimated_delivery_time,time_of_day,payment_method,coupon_applied,order_completed
+1,Mumbai,Student,713,20,24,Afternoon,COD,0,1
+2,Delhi,Student,1359,40,12,Morning,UPI,0,0
+3,Delhi,Student,1299,20,55,Night,UPI,1,1
+4,Mumbai,Student,1015,30,27,Afternoon,UPI,1,0
+5,Bangalore,Student,885,30,48,Evening,UPI,1,1
+6,Bangalore,Student,1280,30,50,Evening,COD,0,1
+7,Mumbai,Homemaker,616,30,15,Afternoon,UPI,1,1
+8,Jaipur,Student,908,30,23,Evening,COD,0,1
+9,Pune,Homemaker,651,20,39,Night,Card,0,1
+10,Mumbai,Student,215,30,35,Evening,UPI,0,1
+11,Delhi,Homemaker,794,20,51,Night,Card,1,0
+12,Pune,Student,1299,50,26,Night,COD,1,0
+13,Pune,Homemaker,1160,0,58,Morning,UPI,0,1
+14,Bangalore,Homemaker,280,40,34,Night,COD,1,1
+15,Mumbai,Homemaker,384,60,44,Evening,COD,1,0
+16,Bangalore,Student,1079,0,56,Evening,COD,0,1
+17,Mumbai,Homemaker,761,60,42,Afternoon,UPI,1,1
+18,Delhi,Homemaker,151,50,30,Night,UPI,0,1
+19,Jaipur,Student,268,20,46,Morning,UPI,1,1
+20,Delhi,Student,412,60,40,Afternoon,Card,1,1
+21,Delhi,Homemaker,561,60,29,Night,COD,1,1
+22,Delhi,Working Professional,397,20,24,Morning,Card,0,1
+23,Pune,Homemaker,601,0,14,Morning,UPI,0,1
+24,Jaipur,Student,1202,20,27,Night,UPI,0,1
+25,Delhi,Homemaker,1118,20,60,Night,Card,0,0
+26,Bangalore,Working Professional,1017,40,39,Morning,COD,0,0
+27,Jaipur,Student,659,20,22,Night,UPI,1,0
+28,Bangalore,Student,304,40,45,Morning,UPI,0,1
+29,Pune,Student,982,40,40,Afternoon,Card,0,0
+30,Mumbai,Working Professional,693,40,28,Night,COD,1,0
+31,Jaipur,Student,269,50,57,Morning,COD,1,0
+32,Delhi,Working Professional,1179,50,20,Morning,COD,0,1
+33,Mumbai,Homemaker,289,60,25,Night,UPI,0,1
+34,Mumbai,Homemaker,317,40,52,Evening,Card,0,1
+35,Jaipur,Student,693,40,18,Evening,Card,1,1
+36,Mumbai,Student,1088,50,46,Morning,UPI,0,0
+37,Pune,Working Professional,290,20,33,Evening,UPI,1,1
+38,Jaipur,Homemaker,1489,50,10,Evening,COD,0,1
+39,Pune,Working Professional,386,0,57,Afternoon,Card,1,1
+40,Jaipur,Student,1448,30,42,Night,Card,0,0
+41,Bangalore,Working Professional,240,0,31,Afternoon,COD,1,1
+42,Bangalore,Homemaker,1025,50,10,Morning,UPI,0,0
+43,Jaipur,Homemaker,1281,20,37,Afternoon,UPI,1,1
+44,Mumbai,Working Professional,580,60,25,Morning,Card,1,1
+45,Pune,Student,482,20,36,Morning,UPI,1,1
+46,Bangalore,Homemaker,658,30,20,Morning,Card,0,1
+47,Pune,Student,1092,30,29,Afternoon,UPI,0,1
+48,Bangalore,Working Professional,720,0,59,Evening,Card,1,1
+49,Delhi,Working Professional,206,0,26,Afternoon,COD,1,0
+50,Delhi,Working Professional,857,60,60,Evening,Card,0,0
+51,Delhi,Student,671,0,55,Night,UPI,0,0
+52,Mumbai,Homemaker,826,50,30,Morning,COD,1,1
+53,Bangalore,Working Professional,974,60,28,Afternoon,UPI,1,1
+54,Bangalore,Homemaker,506,50,46,Evening,Card,0,0
+55,Pune,Working Professional,1337,50,51,Evening,Card,1,0
+56,Pune,Homemaker,1119,60,20,Morning,Card,1,0
+57,Pune,Homemaker,785,20,22,Afternoon,UPI,0,0
+58,Bangalore,Homemaker,299,40,36,Afternoon,COD,1,1
+59,Pune,Student,1493,60,10,Morning,Card,0,0
+60,Delhi,Working Professional,252,50,25,Morning,Card,0,1
+61,Delhi,Homemaker,1369,30,58,Night,COD,1,1
+62,Delhi,Working Professional,475,60,40,Night,Card,0,1
+63,Jaipur,Homemaker,1142,60,25,Evening,Card,0,1
+64,Pune,Working Professional,837,30,44,Morning,UPI,0,0
+65,Pune,Homemaker,588,0,36,Night,Card,1,1
+66,Pune,Working Professional,947,50,54,Morning,COD,1,0
+67,Jaipur,Working Professional,948,40,44,Afternoon,Card,0,0
+68,Bangalore,Student,946,30,52,Night,COD,0,1
+69,Pune,Homemaker,1243,0,35,Morning,UPI,1,0
+70,Bangalore,Student,252,30,34,Evening,UPI,1,1
+71,Bangalore,Working Professional,1013,30,15,Night,UPI,0,1
+72,Jaipur,Student,1481,0,59,Morning,UPI,0,0
+73,Mumbai,Homemaker,462,20,18,Night,COD,0,1
+74,Pune,Working Professional,674,30,20,Morning,UPI,1,0
+75,Mumbai,Working Professional,1329,60,34,Night,COD,0,0
+76,Pune,Student,767,60,48,Morning,COD,0,0
+77,Bangalore,Homemaker,908,0,42,Evening,UPI,1,1
+78,Mumbai,Working Professional,891,60,39,Afternoon,Card,0,1
+79,Jaipur,Homemaker,1252,40,39,Night,COD,1,1
+80,Pune,Student,721,40,25,Night,COD,1,0
+81,Bangalore,Working Professional,522,40,23,Evening,Card,1,0
+82,Delhi,Homemaker,715,50,10,Afternoon,UPI,0,1
+83,Bangalore,Homemaker,642,60,40,Night,Card,0,0
+84,Pune,Working Professional,648,30,52,Evening,Card,1,1
+85,Delhi,Working Professional,870,60,39,Evening,Card,1,0
+86,Pune,Working Professional,394,60,44,Afternoon,UPI,0,0
+87,Jaipur,Homemaker,1357,50,48,Evening,UPI,0,0
+88,Jaipur,Student,769,0,55,Afternoon,Card,0,1
+89,Delhi,Working Professional,408,60,58,Night,UPI,0,0
+90,Bangalore,Working Professional,1052,30,21,Morning,Card,1,1
+91,Mumbai,Working Professional,1157,0,46,Morning,UPI,0,1
+92,Jaipur,Student,658,0,45,Night,COD,0,1
+93,Bangalore,Working Professional,1056,30,47,Night,Card,0,1
+94,Mumbai,Student,1431,20,26,Morning,UPI,0,0
+95,Mumbai,Student,155,40,38,Night,Card,0,0
+96,Jaipur,Homemaker,1079,0,53,Afternoon,Card,0,1
+97,Delhi,Student,1476,20,27,Afternoon,UPI,0,0
+98,Jaipur,Homemaker,1315,30,38,Morning,Card,1,1
+99,Jaipur,Homemaker,1255,40,38,Morning,COD,0,1
+100,Jaipur,Homemaker,662,0,15,Afternoon,COD,0,1
+101,Jaipur,Homemaker,232,20,40,Night,Card,0,1
+102,Bangalore,Homemaker,1157,0,40,Evening,Card,1,1
+103,Mumbai,Student,825,40,54,Night,Card,1,1
+104,Delhi,Student,1081,0,30,Evening,Card,0,1
+105,Bangalore,Homemaker,152,60,44,Night,Card,0,0
+106,Jaipur,Homemaker,1170,60,38,Morning,UPI,1,1
+107,Jaipur,Working Professional,1142,0,11,Afternoon,COD,0,1
+108,Mumbai,Homemaker,985,0,24,Morning,Card,0,1
+109,Pune,Working Professional,747,50,55,Evening,Card,1,1
+110,Pune,Working Professional,1278,20,34,Afternoon,COD,0,1
+111,Jaipur,Working Professional,846,50,27,Morning,Card,1,1
+112,Delhi,Homemaker,1152,20,38,Night,Card,1,1
+113,Delhi,Working Professional,1082,30,22,Afternoon,COD,1,1
+114,Bangalore,Student,801,60,40,Night,Card,0,0
+115,Mumbai,Student,1178,50,31,Morning,Card,0,1
+116,Bangalore,Student,445,40,51,Afternoon,UPI,1,1
+117,Jaipur,Working Professional,1426,60,35,Morning,Card,1,1
+118,Bangalore,Homemaker,223,50,14,Afternoon,COD,1,1
+119,Mumbai,Working Professional,351,60,55,Morning,Card,0,1
+120,Mumbai,Student,814,0,28,Evening,Card,1,1
+121,Delhi,Working Professional,1309,60,60,Afternoon,UPI,0,0
+122,Bangalore,Homemaker,643,40,47,Afternoon,UPI,1,1
+123,Bangalore,Working Professional,169,40,28,Afternoon,UPI,1,1
+124,Delhi,Working Professional,1458,40,54,Evening,Card,1,0
+125,Bangalore,Working Professional,368,20,34,Evening,COD,1,1
+126,Jaipur,Student,1498,40,27,Morning,COD,0,1
+127,Bangalore,Working Professional,621,50,32,Afternoon,COD,0,1
+128,Pune,Homemaker,348,60,51,Morning,Card,1,0
+129,Jaipur,Homemaker,419,0,28,Evening,COD,1,1
+130,Pune,Homemaker,899,50,42,Evening,UPI,1,1
+131,Bangalore,Working Professional,843,0,39,Morning,UPI,0,1
+132,Bangalore,Homemaker,899,0,60,Night,UPI,1,1
+133,Bangalore,Working Professional,686,50,34,Evening,UPI,0,0
+134,Delhi,Homemaker,821,50,24,Morning,COD,1,1
+135,Jaipur,Homemaker,986,0,18,Morning,UPI,1,1
+136,Mumbai,Student,630,50,18,Night,Card,1,1
+137,Delhi,Working Professional,1352,60,56,Afternoon,Card,0,1
+138,Delhi,Working Professional,722,0,54,Evening,UPI,1,1
+139,Pune,Working Professional,353,60,33,Evening,UPI,1,0
+140,Mumbai,Working Professional,337,60,23,Morning,UPI,1,0
+141,Pune,Homemaker,570,0,58,Afternoon,COD,0,1
+142,Pune,Working Professional,452,50,10,Evening,UPI,0,0
+143,Pune,Student,202,20,10,Evening,UPI,1,0
+144,Jaipur,Student,409,60,36,Morning,COD,0,1
+145,Jaipur,Homemaker,1365,0,38,Afternoon,COD,0,1
+146,Delhi,Working Professional,1088,60,11,Morning,Card,1,1
+147,Mumbai,Working Professional,1058,0,15,Evening,COD,0,0
+148,Jaipur,Homemaker,1446,50,45,Evening,Card,1,0
+149,Delhi,Working Professional,353,60,17,Afternoon,Card,1,1
+150,Bangalore,Working Professional,1078,40,36,Morning,Card,1,1
+151,Jaipur,Working Professional,462,60,40,Morning,UPI,0,0
+152,Mumbai,Homemaker,913,20,45,Morning,COD,1,1
+153,Bangalore,Working Professional,1016,60,13,Evening,COD,1,1
+154,Delhi,Homemaker,585,20,52,Night,UPI,0,0
+155,Delhi,Working Professional,385,30,46,Afternoon,Card,0,1
+156,Jaipur,Student,519,30,54,Evening,Card,1,0
+157,Pune,Homemaker,1496,40,14,Afternoon,COD,0,0
+158,Delhi,Student,920,40,39,Evening,UPI,1,0
+159,Jaipur,Homemaker,1371,0,13,Afternoon,UPI,0,1
+160,Jaipur,Working Professional,1018,40,48,Night,Card,1,0
+161,Delhi,Student,856,40,17,Evening,COD,1,1
+162,Jaipur,Student,601,40,48,Morning,UPI,0,0
+163,Pune,Student,673,30,30,Morning,UPI,1,1
+164,Pune,Student,928,50,55,Afternoon,COD,1,0
+165,Mumbai,Working Professional,188,40,14,Evening,COD,1,1
+166,Bangalore,Working Professional,385,40,11,Evening,UPI,1,1
+167,Jaipur,Student,1044,0,25,Night,COD,1,1
+168,Bangalore,Working Professional,845,20,31,Afternoon,UPI,0,1
+169,Pune,Working Professional,869,60,51,Afternoon,UPI,0,0
+170,Pune,Student,1383,20,58,Morning,UPI,1,1
+171,Delhi,Homemaker,1069,60,46,Evening,COD,1,0
+172,Mumbai,Working Professional,1055,60,29,Evening,COD,0,0
+173,Mumbai,Working Professional,1095,40,12,Morning,Card,1,0
+174,Mumbai,Homemaker,1366,50,34,Night,COD,0,0
+175,Delhi,Homemaker,535,30,48,Night,COD,0,1
+176,Bangalore,Student,853,60,15,Afternoon,UPI,0,1
+177,Bangalore,Homemaker,1220,50,20,Evening,Card,1,1
+178,Jaipur,Homemaker,1374,0,60,Evening,UPI,1,0
+179,Bangalore,Working Professional,666,60,52,Afternoon,Card,0,0
+180,Pune,Working Professional,785,60,54,Night,UPI,0,0
+181,Bangalore,Homemaker,822,20,52,Morning,COD,1,1
+182,Mumbai,Working Professional,782,20,23,Evening,Card,0,1
+183,Pune,Student,308,30,60,Morning,COD,0,1
+184,Delhi,Student,1373,40,19,Afternoon,UPI,0,1
+185,Mumbai,Working Professional,896,60,56,Afternoon,Card,1,1
+186,Bangalore,Student,1243,20,29,Night,UPI,1,1
+187,Delhi,Working Professional,1095,30,59,Night,COD,1,1
+188,Pune,Homemaker,433,30,13,Night,Card,0,1
+189,Delhi,Student,733,0,58,Afternoon,Card,1,1
+190,Pune,Working Professional,337,20,38,Evening,UPI,1,0
+191,Delhi,Working Professional,632,40,15,Evening,UPI,0,0
+192,Mumbai,Homemaker,1481,30,60,Afternoon,UPI,0,0
+193,Bangalore,Homemaker,434,60,40,Night,COD,0,1
+194,Mumbai,Working Professional,591,20,45,Night,UPI,1,0
+195,Mumbai,Student,638,40,50,Night,UPI,0,0
+196,Bangalore,Homemaker,1247,0,50,Afternoon,COD,0,0
+197,Mumbai,Homemaker,872,20,46,Night,UPI,0,1
+198,Jaipur,Student,1227,50,42,Morning,Card,1,0
+199,Bangalore,Working Professional,669,60,11,Evening,UPI,1,0
+200,Mumbai,Homemaker,830,20,12,Evening,COD,1,1
+201,Pune,Homemaker,1101,60,40,Afternoon,UPI,0,1
+202,Bangalore,Student,750,20,12,Afternoon,UPI,1,1
+203,Delhi,Working Professional,1262,40,26,Morning,COD,0,0
+204,Mumbai,Homemaker,829,30,17,Evening,Card,1,1
+205,Bangalore,Working Professional,532,40,54,Night,Card,1,1
+206,Bangalore,Student,1031,50,21,Evening,Card,0,0
+207,Jaipur,Working Professional,1063,50,55,Night,UPI,1,0
+208,Mumbai,Homemaker,872,50,37,Evening,COD,0,0
+209,Bangalore,Working Professional,1200,60,53,Afternoon,UPI,0,1
+210,Bangalore,Student,408,0,25,Evening,Card,1,1
+211,Mumbai,Homemaker,464,60,38,Evening,Card,1,1
+212,Delhi,Student,1234,30,35,Evening,COD,1,1
+213,Mumbai,Student,531,40,43,Night,COD,0,0
+214,Jaipur,Homemaker,1063,20,49,Evening,COD,1,0
+215,Pune,Student,1075,20,55,Night,UPI,1,1
+216,Mumbai,Homemaker,1260,30,29,Afternoon,COD,0,1
+217,Delhi,Student,398,20,60,Afternoon,UPI,1,0
+218,Delhi,Homemaker,905,40,45,Afternoon,COD,0,0
+219,Bangalore,Homemaker,1130,50,36,Night,COD,0,0
+220,Jaipur,Homemaker,301,40,39,Evening,UPI,0,1
+221,Pune,Working Professional,1179,0,17,Afternoon,Card,0,0
+222,Pune,Working Professional,1212,30,15,Evening,UPI,1,0
+223,Jaipur,Homemaker,1242,0,42,Afternoon,COD,0,0
+224,Delhi,Homemaker,1389,30,46,Morning,UPI,0,0
+225,Delhi,Working Professional,1483,20,59,Night,COD,0,1
+226,Delhi,Working Professional,1464,30,40,Afternoon,COD,1,1
+227,Mumbai,Homemaker,272,20,38,Night,Card,1,1
+228,Delhi,Student,790,60,30,Evening,Card,0,1
+229,Delhi,Homemaker,367,30,25,Night,UPI,1,1
+230,Pune,Student,253,30,34,Night,UPI,0,1
+231,Delhi,Homemaker,790,20,58,Afternoon,Card,1,1
+232,Jaipur,Working Professional,197,0,35,Night,UPI,0,1
+233,Mumbai,Student,726,40,48,Night,Card,0,1
+234,Bangalore,Student,691,60,33,Night,Card,0,0
+235,Delhi,Homemaker,548,30,45,Evening,UPI,1,1
+236,Delhi,Working Professional,1426,60,49,Morning,UPI,0,0
+237,Jaipur,Homemaker,898,20,22,Night,COD,0,0
+238,Pune,Homemaker,832,40,43,Night,UPI,0,0
+239,Delhi,Working Professional,482,40,49,Evening,COD,1,1
+240,Delhi,Homemaker,1153,60,46,Evening,Card,0,0
+241,Mumbai,Working Professional,1345,30,60,Morning,COD,1,1
+242,Delhi,Homemaker,616,60,13,Night,UPI,1,0
+243,Pune,Student,1322,60,17,Afternoon,UPI,1,0
+244,Pune,Working Professional,567,40,42,Night,COD,0,1
+245,Delhi,Student,1298,30,52,Night,COD,1,0
+246,Pune,Working Professional,1241,30,44,Evening,COD,1,1
+247,Pune,Student,721,50,29,Afternoon,Card,1,1
+248,Bangalore,Working Professional,1132,30,45,Evening,Card,0,1
+249,Delhi,Working Professional,958,30,59,Afternoon,Card,0,0
+250,Mumbai,Working Professional,1055,60,26,Night,UPI,0,1
+251,Jaipur,Homemaker,706,20,16,Afternoon,UPI,0,1
+252,Delhi,Student,1456,20,13,Morning,Card,1,1
+253,Mumbai,Homemaker,431,0,45,Afternoon,Card,1,1
+254,Pune,Working Professional,807,30,51,Morning,UPI,0,1
+255,Mumbai,Student,1005,20,12,Night,Card,0,1
+256,Jaipur,Student,168,30,46,Morning,Card,1,1
+257,Delhi,Homemaker,1161,20,42,Night,Card,0,1
+258,Jaipur,Student,1089,60,26,Afternoon,UPI,1,1
+259,Delhi,Homemaker,545,20,49,Night,Card,1,0
+260,Mumbai,Student,437,40,30,Afternoon,UPI,1,0
+261,Bangalore,Working Professional,825,30,47,Morning,Card,1,1
+262,Mumbai,Homemaker,392,40,29,Afternoon,Card,1,1
+263,Jaipur,Working Professional,1408,20,24,Afternoon,Card,0,1
+264,Delhi,Working Professional,1001,60,45,Night,COD,0,1
+265,Delhi,Student,1226,40,43,Evening,UPI,0,0
+266,Delhi,Homemaker,564,50,44,Afternoon,UPI,1,1
+267,Bangalore,Student,570,60,47,Night,UPI,1,1
+268,Bangalore,Student,1201,40,39,Morning,COD,1,1
+269,Jaipur,Homemaker,194,40,26,Morning,COD,0,1
+270,Mumbai,Working Professional,855,60,14,Morning,UPI,1,0
+271,Bangalore,Student,427,60,56,Night,Card,1,0
+272,Bangalore,Working Professional,314,60,52,Afternoon,COD,1,0
+273,Delhi,Working Professional,1233,20,56,Afternoon,UPI,0,1
+274,Bangalore,Homemaker,1265,40,44,Night,UPI,0,0
+275,Pune,Working Professional,536,60,58,Morning,UPI,1,1
+276,Mumbai,Student,572,0,16,Morning,Card,0,1
+277,Mumbai,Working Professional,1048,20,44,Afternoon,UPI,0,1
+278,Jaipur,Student,1329,30,46,Evening,UPI,1,1
+279,Delhi,Student,996,30,27,Morning,COD,0,1
+280,Bangalore,Homemaker,1165,0,32,Night,COD,1,1
+281,Bangalore,Student,764,40,21,Night,UPI,0,0
+282,Pune,Working Professional,268,50,36,Night,COD,0,0
+283,Jaipur,Student,826,60,15,Night,Card,0,0
+284,Pune,Student,699,40,53,Morning,UPI,0,1
+285,Delhi,Homemaker,1294,20,40,Afternoon,Card,1,1
+286,Mumbai,Student,539,60,17,Night,UPI,0,0
+287,Pune,Homemaker,808,30,34,Night,COD,1,1
+288,Jaipur,Homemaker,1168,40,16,Night,Card,0,0
+289,Bangalore,Student,1302,20,57,Afternoon,UPI,1,1
+290,Delhi,Homemaker,1005,30,19,Afternoon,Card,0,1
+291,Pune,Working Professional,1277,60,53,Evening,Card,1,1
+292,Bangalore,Working Professional,494,60,60,Evening,UPI,0,0
+293,Bangalore,Student,1260,60,13,Morning,UPI,0,1
+294,Bangalore,Student,1441,20,14,Afternoon,UPI,0,1
+295,Jaipur,Student,1415,60,52,Night,COD,1,0
+296,Delhi,Homemaker,992,0,11,Evening,COD,1,0
+297,Bangalore,Student,369,0,43,Afternoon,UPI,0,1
+298,Jaipur,Working Professional,697,40,15,Evening,Card,1,1
+299,Pune,Working Professional,315,60,51,Morning,UPI,1,0
+300,Delhi,Working Professional,264,60,10,Afternoon,UPI,1,1
+301,Jaipur,Homemaker,345,50,12,Afternoon,UPI,1,0
+302,Mumbai,Homemaker,724,50,46,Morning,UPI,1,0
+303,Pune,Homemaker,445,60,35,Morning,Card,0,1
+304,Delhi,Working Professional,1257,30,34,Afternoon,COD,0,1
+305,Jaipur,Student,350,40,24,Morning,Card,1,1
+306,Jaipur,Student,1448,30,60,Night,Card,0,0
+307,Bangalore,Working Professional,530,60,47,Night,UPI,1,1
+308,Mumbai,Student,698,20,34,Afternoon,COD,1,1
+309,Mumbai,Student,160,30,38,Evening,Card,0,0
+310,Pune,Working Professional,1069,50,45,Night,UPI,0,0
+311,Delhi,Student,1372,50,60,Evening,Card,0,0
+312,Bangalore,Student,1295,20,46,Afternoon,COD,1,0
+313,Jaipur,Working Professional,699,40,19,Morning,UPI,1,0
+314,Jaipur,Working Professional,307,30,26,Afternoon,COD,1,1
+315,Pune,Working Professional,369,20,29,Morning,Card,1,1
+316,Bangalore,Working Professional,1051,30,37,Afternoon,Card,1,1
+317,Pune,Working Professional,793,20,35,Evening,Card,1,1
+318,Pune,Working Professional,920,30,60,Night,Card,0,1
+319,Pune,Homemaker,1267,20,53,Morning,COD,1,1
+320,Pune,Working Professional,746,60,14,Night,COD,1,0
+321,Jaipur,Student,667,60,19,Night,Card,0,0
+322,Delhi,Working Professional,1342,40,44,Night,COD,0,1
+323,Jaipur,Homemaker,1249,50,50,Morning,UPI,0,0
+324,Jaipur,Student,1475,50,12,Night,Card,1,0
+325,Mumbai,Working Professional,604,50,57,Afternoon,Card,1,0
+326,Delhi,Homemaker,1174,20,32,Morning,Card,0,1
+327,Mumbai,Student,440,30,29,Evening,Card,0,1
+328,Jaipur,Working Professional,349,40,56,Night,Card,0,0
+329,Mumbai,Student,852,60,16,Afternoon,COD,0,1
+330,Delhi,Student,827,50,37,Night,UPI,1,1
+331,Pune,Homemaker,1496,40,35,Morning,COD,0,0
+332,Bangalore,Working Professional,159,60,23,Afternoon,Card,0,1
+333,Delhi,Student,899,30,22,Night,UPI,1,1
+334,Bangalore,Homemaker,1458,30,48,Night,COD,1,1
+335,Jaipur,Working Professional,1087,50,21,Evening,COD,0,1
+336,Jaipur,Student,638,30,17,Afternoon,Card,0,1
+337,Bangalore,Homemaker,432,50,34,Night,UPI,1,1
+338,Pune,Homemaker,491,40,28,Afternoon,UPI,1,1
+339,Delhi,Student,885,0,41,Afternoon,UPI,1,1
+340,Delhi,Homemaker,1163,40,53,Night,Card,1,0
+341,Mumbai,Homemaker,213,20,28,Morning,Card,0,1
+342,Pune,Working Professional,1308,60,59,Night,COD,0,0
+343,Jaipur,Homemaker,901,50,58,Morning,COD,1,1
+344,Bangalore,Student,1488,20,29,Morning,Card,1,1
+345,Mumbai,Working Professional,390,20,23,Evening,COD,1,1
+346,Pune,Student,573,0,46,Evening,COD,1,1
+347,Pune,Working Professional,749,30,46,Evening,COD,0,0
+348,Bangalore,Student,717,60,18,Afternoon,UPI,0,1
+349,Pune,Homemaker,954,40,19,Evening,COD,1,1
+350,Mumbai,Homemaker,340,40,42,Evening,COD,1,0
+351,Bangalore,Working Professional,1341,0,59,Morning,COD,1,1
+352,Jaipur,Student,1244,40,23,Night,UPI,1,0
+353,Jaipur,Working Professional,1270,50,18,Night,Card,0,0
+354,Bangalore,Student,404,20,38,Night,UPI,1,0
+355,Pune,Homemaker,768,20,27,Morning,COD,1,1
+356,Jaipur,Homemaker,1478,20,13,Night,COD,1,1
+357,Pune,Working Professional,1492,0,55,Morning,UPI,0,0
+358,Pune,Homemaker,613,50,53,Night,UPI,0,0
+359,Mumbai,Working Professional,420,40,14,Afternoon,Card,0,1
+360,Mumbai,Student,791,30,29,Afternoon,Card,0,1
+361,Pune,Student,1236,50,10,Afternoon,Card,1,1
+362,Pune,Working Professional,1411,60,38,Afternoon,UPI,0,0
+363,Mumbai,Homemaker,936,30,37,Evening,UPI,0,0
+364,Mumbai,Student,1283,50,48,Evening,COD,0,1
+365,Jaipur,Student,1210,50,42,Afternoon,COD,1,0
+366,Mumbai,Student,1163,40,17,Afternoon,Card,0,1
+367,Mumbai,Working Professional,798,20,34,Night,Card,0,1
+368,Mumbai,Student,1352,0,10,Evening,UPI,0,1
+369,Bangalore,Homemaker,736,60,55,Night,Card,1,0
+370,Delhi,Homemaker,1411,20,27,Morning,Card,0,1
+371,Pune,Student,1248,30,35,Morning,Card,1,1
+372,Pune,Student,650,0,37,Morning,Card,0,1
+373,Pune,Student,175,60,18,Morning,UPI,1,1
+374,Delhi,Homemaker,680,20,33,Afternoon,COD,1,1
+375,Mumbai,Student,836,40,27,Morning,Card,0,1
+376,Delhi,Working Professional,263,40,46,Afternoon,Card,0,0
+377,Mumbai,Homemaker,386,20,57,Morning,UPI,0,0
+378,Bangalore,Working Professional,934,20,21,Morning,COD,1,1
+379,Pune,Working Professional,805,30,14,Evening,UPI,0,0
+380,Delhi,Student,971,0,39,Evening,Card,1,1
+381,Bangalore,Student,905,20,28,Evening,COD,0,1
+382,Delhi,Working Professional,550,60,44,Afternoon,UPI,0,1
+383,Mumbai,Student,1259,30,50,Morning,Card,0,1
+384,Bangalore,Homemaker,779,0,23,Afternoon,Card,1,1
+385,Pune,Homemaker,723,0,12,Afternoon,COD,1,1
+386,Jaipur,Working Professional,323,50,16,Afternoon,COD,1,0
+387,Delhi,Student,1040,60,18,Afternoon,Card,1,1
+388,Bangalore,Homemaker,818,30,38,Evening,UPI,0,1
+389,Pune,Homemaker,373,20,16,Afternoon,Card,1,1
+390,Mumbai,Homemaker,883,20,38,Evening,Card,1,1
+391,Mumbai,Student,773,60,54,Morning,UPI,1,0
+392,Pune,Working Professional,961,50,13,Evening,Card,0,0
+393,Bangalore,Working Professional,1288,60,45,Afternoon,UPI,1,0
+394,Pune,Student,174,0,59,Afternoon,UPI,0,1
+395,Jaipur,Homemaker,1440,60,15,Evening,UPI,0,1
+396,Pune,Homemaker,1058,20,15,Evening,UPI,0,1
+397,Mumbai,Student,1325,40,56,Night,Card,0,0
+398,Bangalore,Student,874,20,21,Evening,Card,1,1
+399,Mumbai,Homemaker,1418,50,25,Evening,Card,1,1
+400,Bangalore,Student,329,30,34,Afternoon,Card,0,1
+401,Delhi,Student,1441,50,60,Morning,Card,1,0
+402,Bangalore,Working Professional,1308,50,30,Night,Card,0,0
+403,Delhi,Student,210,30,13,Night,COD,1,1
+404,Pune,Student,355,20,52,Afternoon,Card,0,1
+405,Pune,Homemaker,945,30,21,Afternoon,UPI,1,1
+406,Jaipur,Homemaker,207,60,54,Evening,COD,0,0
+407,Pune,Working Professional,1260,30,21,Night,UPI,0,0
+408,Delhi,Student,190,50,40,Morning,Card,0,1
+409,Jaipur,Homemaker,513,30,13,Morning,UPI,0,1
+410,Delhi,Working Professional,298,30,55,Night,COD,0,0
+411,Jaipur,Student,472,60,37,Night,COD,1,0
+412,Delhi,Homemaker,1406,30,24,Afternoon,Card,1,1
+413,Jaipur,Student,513,60,10,Night,COD,0,0
+414,Jaipur,Homemaker,602,60,46,Morning,Card,0,0
+415,Mumbai,Student,860,30,20,Morning,COD,1,1
+416,Jaipur,Student,661,60,14,Evening,Card,0,1
+417,Mumbai,Working Professional,1047,60,36,Afternoon,Card,1,1
+418,Jaipur,Homemaker,918,0,40,Afternoon,UPI,1,0
+419,Mumbai,Working Professional,191,30,26,Morning,UPI,1,1
+420,Bangalore,Student,303,50,15,Evening,COD,1,1
+421,Bangalore,Homemaker,487,50,37,Afternoon,UPI,0,0
+422,Pune,Working Professional,1284,60,56,Evening,COD,1,0
+423,Mumbai,Student,954,50,45,Night,UPI,0,0
+424,Bangalore,Student,753,60,50,Night,UPI,0,0
+425,Pune,Homemaker,747,0,40,Morning,Card,1,1
+426,Jaipur,Student,1464,50,34,Afternoon,Card,1,1
+427,Bangalore,Student,689,40,39,Evening,UPI,1,1
+428,Pune,Homemaker,348,0,52,Evening,COD,1,1
+429,Delhi,Student,1283,0,34,Night,COD,1,1
+430,Pune,Working Professional,762,0,35,Morning,COD,0,0
+431,Bangalore,Student,492,20,22,Afternoon,UPI,1,0
+432,Bangalore,Student,1434,20,48,Evening,Card,0,0
+433,Delhi,Working Professional,1280,30,27,Night,UPI,1,0
+434,Pune,Student,1310,50,47,Morning,UPI,0,1
+435,Delhi,Working Professional,991,30,34,Night,COD,1,0
+436,Jaipur,Working Professional,444,50,48,Night,UPI,1,1
+437,Jaipur,Homemaker,636,0,57,Night,Card,1,0
+438,Jaipur,Working Professional,724,40,54,Morning,UPI,0,0
+439,Bangalore,Working Professional,701,60,36,Morning,UPI,1,0
+440,Bangalore,Homemaker,1142,50,33,Morning,COD,0,0
+441,Delhi,Working Professional,427,50,46,Morning,UPI,0,1
+442,Pune,Student,660,0,39,Morning,Card,0,1
+443,Bangalore,Homemaker,962,60,17,Morning,UPI,1,1
+444,Bangalore,Student,1121,50,45,Evening,Card,0,1
+445,Jaipur,Homemaker,335,30,11,Night,UPI,0,1
+446,Pune,Student,1475,20,53,Afternoon,Card,1,1
+447,Mumbai,Working Professional,420,60,21,Morning,UPI,1,1
+448,Jaipur,Homemaker,1466,30,37,Night,Card,1,1
+449,Bangalore,Working Professional,1216,50,35,Morning,UPI,1,1
+450,Delhi,Homemaker,728,30,53,Morning,Card,0,0
+451,Jaipur,Homemaker,815,30,26,Evening,UPI,0,1
+452,Pune,Student,1378,40,52,Evening,COD,0,1
+453,Bangalore,Working Professional,681,40,35,Night,COD,0,1
+454,Delhi,Student,852,60,55,Afternoon,COD,1,1
+455,Jaipur,Homemaker,764,20,52,Afternoon,Card,0,1
+456,Jaipur,Homemaker,1294,20,53,Evening,COD,0,0
+457,Pune,Homemaker,778,40,60,Evening,Card,1,1
+458,Bangalore,Student,1113,0,50,Morning,Card,0,1
+459,Bangalore,Homemaker,761,40,13,Afternoon,UPI,0,0
+460,Delhi,Working Professional,443,30,55,Afternoon,UPI,1,0
+461,Pune,Working Professional,1449,0,10,Night,Card,0,1
+462,Pune,Homemaker,474,40,60,Morning,UPI,1,1
+463,Bangalore,Working Professional,1127,40,10,Morning,COD,0,1
+464,Mumbai,Working Professional,1237,20,11,Morning,COD,0,1
+465,Jaipur,Working Professional,414,0,34,Evening,UPI,0,1
+466,Jaipur,Working Professional,1083,60,43,Evening,Card,0,0
+467,Bangalore,Working Professional,535,20,35,Morning,UPI,0,1
+468,Pune,Student,194,50,42,Afternoon,UPI,1,1
+469,Mumbai,Working Professional,1461,30,59,Morning,COD,0,1
+470,Mumbai,Student,387,40,38,Night,UPI,1,0
+471,Pune,Student,1440,0,29,Night,COD,0,1
+472,Jaipur,Homemaker,1390,60,18,Night,UPI,0,0
+473,Mumbai,Working Professional,556,50,22,Evening,COD,0,0
+474,Bangalore,Working Professional,478,0,45,Night,UPI,1,0
+475,Mumbai,Student,332,0,46,Night,UPI,0,1
+476,Mumbai,Homemaker,357,30,51,Afternoon,Card,1,1
+477,Mumbai,Student,507,0,28,Evening,COD,1,1
+478,Mumbai,Student,243,0,18,Afternoon,Card,1,1
+479,Delhi,Working Professional,340,30,31,Afternoon,UPI,1,1
+480,Bangalore,Working Professional,939,60,40,Night,COD,0,0
+481,Mumbai,Student,362,40,47,Night,COD,1,0
+482,Bangalore,Working Professional,1402,0,53,Afternoon,Card,1,0
+483,Bangalore,Working Professional,244,0,26,Evening,UPI,0,1
+484,Jaipur,Homemaker,1221,60,54,Morning,Card,0,0
+485,Bangalore,Student,1293,50,13,Morning,COD,0,1
+486,Bangalore,Working Professional,488,0,58,Night,Card,0,0
+487,Jaipur,Student,1188,20,45,Night,Card,0,0
+488,Bangalore,Homemaker,1067,0,41,Night,Card,0,1
+489,Mumbai,Student,976,40,12,Morning,UPI,1,1
+490,Delhi,Student,1490,60,39,Evening,Card,0,1
+491,Bangalore,Working Professional,1297,50,48,Night,COD,1,1
+492,Mumbai,Student,1499,20,10,Evening,Card,1,1
+493,Jaipur,Homemaker,367,0,20,Night,UPI,1,0
+494,Delhi,Student,534,0,35,Afternoon,Card,0,1
+495,Mumbai,Working Professional,245,60,53,Morning,Card,1,1
+496,Delhi,Student,1171,0,43,Morning,COD,1,1
+497,Bangalore,Homemaker,512,60,47,Afternoon,COD,0,0
+498,Delhi,Homemaker,809,50,34,Night,COD,0,0
+499,Jaipur,Working Professional,1077,20,18,Night,COD,1,1
+500,Delhi,Working Professional,1283,60,23,Afternoon,UPI,1,1
+501,Pune,Homemaker,1481,20,42,Evening,COD,0,1
+502,Delhi,Working Professional,1343,50,52,Night,COD,1,1
+503,Bangalore,Student,1220,0,11,Night,UPI,0,1
+504,Pune,Working Professional,479,30,53,Evening,UPI,0,1
+505,Jaipur,Student,1258,0,32,Night,UPI,0,1
+506,Delhi,Working Professional,636,50,60,Evening,COD,0,1
+507,Bangalore,Working Professional,790,50,13,Morning,COD,1,0
+508,Bangalore,Student,1447,60,55,Evening,COD,0,1
+509,Pune,Working Professional,1069,20,53,Morning,UPI,0,1
+510,Mumbai,Working Professional,233,40,27,Evening,UPI,0,1
+511,Jaipur,Student,826,40,55,Afternoon,UPI,0,1
+512,Delhi,Student,1430,50,52,Evening,Card,1,0
+513,Jaipur,Homemaker,600,20,43,Morning,COD,0,1
+514,Delhi,Working Professional,338,30,24,Afternoon,COD,1,1
+515,Jaipur,Student,1416,50,40,Morning,UPI,1,1
+516,Delhi,Homemaker,649,0,53,Evening,Card,0,0
+517,Delhi,Homemaker,729,0,43,Evening,COD,1,1
+518,Jaipur,Homemaker,544,30,42,Morning,UPI,0,1
+519,Delhi,Homemaker,165,60,14,Afternoon,COD,0,1
+520,Bangalore,Student,571,50,54,Night,COD,0,0
+521,Pune,Student,1090,60,31,Morning,UPI,0,0
+522,Jaipur,Homemaker,294,50,24,Evening,Card,1,1
+523,Bangalore,Working Professional,797,0,34,Morning,COD,0,1
+524,Delhi,Student,1349,0,54,Morning,Card,0,0
+525,Jaipur,Homemaker,327,30,58,Night,Card,1,1
+526,Mumbai,Working Professional,470,50,24,Afternoon,COD,1,1
+527,Delhi,Working Professional,1448,20,29,Evening,UPI,0,0
+528,Mumbai,Homemaker,1371,40,44,Morning,Card,0,1
+529,Jaipur,Student,995,60,42,Afternoon,UPI,0,0
+530,Jaipur,Student,384,20,52,Morning,COD,1,1
+531,Mumbai,Working Professional,287,30,16,Afternoon,COD,1,1
+532,Jaipur,Student,1492,20,16,Evening,COD,0,1
+533,Jaipur,Working Professional,1072,30,49,Evening,COD,0,1
+534,Jaipur,Working Professional,1027,20,10,Evening,UPI,0,1
+535,Bangalore,Working Professional,886,20,53,Evening,Card,1,1
+536,Jaipur,Working Professional,1279,0,21,Morning,Card,0,1
+537,Pune,Working Professional,1433,0,56,Morning,UPI,0,1
+538,Delhi,Working Professional,1358,20,12,Evening,COD,1,1
+539,Pune,Working Professional,953,20,59,Evening,UPI,1,1
+540,Mumbai,Working Professional,895,50,10,Afternoon,COD,0,1
+541,Pune,Working Professional,476,20,46,Afternoon,COD,1,1
+542,Mumbai,Student,1148,20,14,Evening,Card,0,0
+543,Pune,Homemaker,889,40,40,Night,UPI,0,1
+544,Jaipur,Student,1217,60,27,Evening,COD,0,0
+545,Bangalore,Working Professional,1353,60,14,Evening,Card,0,1
+546,Jaipur,Working Professional,1147,40,48,Morning,COD,0,0
+547,Pune,Student,1203,60,27,Afternoon,UPI,0,0
+548,Delhi,Homemaker,392,60,24,Night,Card,0,1
+549,Bangalore,Working Professional,581,50,20,Night,UPI,0,0
+550,Delhi,Homemaker,479,20,50,Morning,COD,0,0
+551,Jaipur,Student,1208,40,48,Morning,COD,1,1
+552,Pune,Working Professional,1392,40,40,Afternoon,UPI,1,1
+553,Delhi,Student,1426,60,42,Evening,UPI,1,1
+554,Delhi,Homemaker,290,20,34,Night,UPI,0,0
+555,Delhi,Homemaker,1009,20,48,Morning,UPI,1,1
+556,Delhi,Student,1238,50,58,Morning,UPI,1,1
+557,Delhi,Homemaker,152,60,51,Night,COD,1,0
+558,Mumbai,Homemaker,1235,40,24,Night,Card,1,1
+559,Delhi,Student,1021,20,26,Night,UPI,0,0
+560,Delhi,Working Professional,677,20,10,Morning,COD,0,1
+561,Bangalore,Homemaker,570,60,30,Night,Card,0,0
+562,Delhi,Working Professional,685,50,37,Evening,COD,1,1
+563,Bangalore,Student,996,50,60,Night,UPI,1,0
+564,Bangalore,Working Professional,778,50,32,Night,COD,0,1
+565,Mumbai,Homemaker,620,40,60,Afternoon,UPI,0,0
+566,Jaipur,Homemaker,1407,60,53,Morning,UPI,1,1
+567,Mumbai,Student,447,40,48,Night,UPI,0,0
+568,Jaipur,Student,1397,0,56,Night,Card,1,1
+569,Delhi,Student,508,60,41,Night,UPI,0,0
+570,Delhi,Working Professional,548,0,60,Afternoon,COD,0,1
+571,Jaipur,Student,1491,0,20,Morning,Card,1,1
+572,Bangalore,Working Professional,1350,20,43,Morning,COD,0,1
+573,Delhi,Working Professional,1295,50,32,Evening,Card,0,1
+574,Pune,Working Professional,977,50,10,Evening,UPI,1,1
+575,Delhi,Student,1180,30,31,Morning,COD,1,1
+576,Delhi,Working Professional,1056,40,46,Night,UPI,1,1
+577,Bangalore,Homemaker,1093,50,11,Night,UPI,1,0
+578,Pune,Homemaker,620,30,36,Evening,COD,0,1
+579,Jaipur,Student,738,0,35,Evening,UPI,0,1
+580,Jaipur,Student,1324,30,21,Afternoon,Card,0,1
+581,Pune,Working Professional,573,20,22,Afternoon,COD,1,1
+582,Mumbai,Student,310,60,52,Night,COD,0,0
+583,Delhi,Student,1137,30,49,Evening,Card,1,1
+584,Delhi,Working Professional,964,20,58,Afternoon,UPI,1,1
+585,Delhi,Student,1179,30,35,Afternoon,Card,0,1
+586,Bangalore,Working Professional,167,0,53,Afternoon,Card,0,0
+587,Delhi,Working Professional,533,50,26,Afternoon,Card,1,1
+588,Jaipur,Working Professional,526,40,37,Afternoon,Card,1,1
+589,Bangalore,Working Professional,1073,20,46,Afternoon,COD,0,1
+590,Jaipur,Student,1287,40,34,Afternoon,UPI,0,0
+591,Mumbai,Student,1013,40,18,Evening,Card,1,0
+592,Delhi,Student,965,0,54,Afternoon,UPI,0,1
+593,Bangalore,Homemaker,347,40,57,Evening,Card,1,0
+594,Delhi,Working Professional,854,0,36,Morning,Card,0,1
+595,Delhi,Student,732,30,30,Night,COD,1,1
+596,Bangalore,Homemaker,736,40,50,Afternoon,UPI,1,0
+597,Delhi,Homemaker,978,0,15,Afternoon,Card,0,1
+598,Jaipur,Homemaker,697,50,51,Night,Card,1,1
+599,Jaipur,Homemaker,1352,50,38,Night,UPI,0,1
+600,Pune,Homemaker,630,60,26,Morning,UPI,0,0
+601,Mumbai,Student,1119,50,13,Morning,Card,0,0
+602,Delhi,Student,322,60,34,Evening,UPI,0,1
+603,Bangalore,Homemaker,408,20,43,Afternoon,UPI,0,1
+604,Jaipur,Working Professional,1106,50,27,Night,UPI,0,1
+605,Bangalore,Homemaker,1452,50,37,Evening,Card,1,1
+606,Mumbai,Working Professional,780,30,36,Evening,UPI,1,0
+607,Delhi,Student,854,30,40,Morning,COD,1,1
+608,Bangalore,Working Professional,168,40,28,Afternoon,UPI,1,0
+609,Delhi,Working Professional,958,20,20,Night,Card,0,1
+610,Bangalore,Homemaker,640,50,58,Evening,Card,1,0
+611,Mumbai,Student,429,30,17,Night,COD,1,1
+612,Delhi,Working Professional,534,30,11,Afternoon,UPI,0,0
+613,Mumbai,Working Professional,701,20,55,Night,COD,0,0
+614,Pune,Student,1160,20,31,Night,Card,1,1
+615,Bangalore,Homemaker,214,30,15,Afternoon,UPI,1,1
+616,Mumbai,Homemaker,1112,20,22,Evening,Card,0,0
+617,Pune,Working Professional,1057,20,57,Morning,UPI,1,1
+618,Mumbai,Homemaker,576,40,34,Evening,Card,0,1
+619,Mumbai,Homemaker,1275,50,17,Evening,Card,1,0
+620,Mumbai,Homemaker,596,0,25,Night,Card,0,0
+621,Jaipur,Homemaker,395,40,60,Afternoon,UPI,0,0
+622,Bangalore,Homemaker,1371,20,33,Morning,UPI,0,1
+623,Delhi,Working Professional,1430,0,13,Evening,COD,0,1
+624,Mumbai,Student,1149,20,30,Evening,Card,0,0
+625,Bangalore,Working Professional,425,30,12,Night,COD,1,1
+626,Delhi,Homemaker,1153,20,46,Afternoon,COD,1,1
+627,Bangalore,Working Professional,1376,50,20,Morning,COD,0,0
+628,Jaipur,Homemaker,901,40,10,Night,COD,0,1
+629,Delhi,Working Professional,1420,20,30,Morning,COD,1,1
+630,Bangalore,Homemaker,465,50,28,Evening,Card,1,0
+631,Delhi,Homemaker,286,0,18,Afternoon,UPI,0,0
+632,Pune,Student,215,50,51,Night,COD,1,0
+633,Delhi,Working Professional,250,30,24,Morning,UPI,0,1
+634,Mumbai,Working Professional,1458,0,33,Night,Card,0,1
+635,Jaipur,Homemaker,233,60,14,Evening,UPI,0,1
+636,Mumbai,Student,623,50,34,Afternoon,UPI,0,1
+637,Pune,Homemaker,1293,40,57,Morning,COD,1,1
+638,Bangalore,Student,491,20,45,Night,COD,1,1
+639,Delhi,Homemaker,1057,30,30,Evening,Card,1,1
+640,Bangalore,Homemaker,812,50,25,Afternoon,Card,1,1
+641,Bangalore,Working Professional,963,0,56,Morning,Card,0,1
+642,Jaipur,Student,765,20,23,Evening,UPI,1,1
+643,Delhi,Homemaker,1318,50,19,Morning,UPI,1,0
+644,Pune,Working Professional,901,50,25,Afternoon,Card,1,0
+645,Bangalore,Homemaker,595,60,14,Evening,Card,0,1
+646,Delhi,Student,1369,60,29,Morning,COD,1,0
+647,Mumbai,Working Professional,862,40,36,Morning,UPI,0,1
+648,Bangalore,Student,774,50,12,Evening,COD,0,0
+649,Pune,Student,253,60,56,Night,Card,0,0
+650,Jaipur,Working Professional,453,20,31,Morning,Card,0,1
+651,Jaipur,Student,966,50,37,Afternoon,UPI,1,1
+652,Bangalore,Working Professional,1485,50,22,Afternoon,UPI,0,0
+653,Bangalore,Working Professional,1329,0,17,Night,Card,1,1
+654,Jaipur,Working Professional,1366,60,11,Evening,UPI,1,1
+655,Bangalore,Homemaker,448,40,12,Afternoon,UPI,1,0
+656,Mumbai,Student,261,20,49,Afternoon,Card,0,0
+657,Mumbai,Working Professional,1071,40,11,Evening,UPI,0,0
+658,Delhi,Working Professional,1273,40,49,Afternoon,COD,0,0
+659,Delhi,Student,673,20,13,Evening,UPI,1,0
+660,Mumbai,Student,945,60,27,Evening,UPI,0,0
+661,Bangalore,Student,929,50,55,Morning,Card,1,1
+662,Delhi,Student,531,20,42,Night,COD,0,0
+663,Delhi,Working Professional,833,40,35,Afternoon,UPI,1,1
+664,Jaipur,Homemaker,769,20,42,Evening,UPI,1,1
+665,Mumbai,Homemaker,723,20,19,Evening,Card,0,0
+666,Bangalore,Homemaker,1404,60,53,Afternoon,Card,0,0
+667,Bangalore,Working Professional,1389,30,38,Afternoon,UPI,0,1
+668,Pune,Student,782,60,55,Afternoon,Card,0,1
+669,Delhi,Student,800,0,45,Morning,UPI,1,1
+670,Pune,Homemaker,210,30,36,Night,Card,1,1
+671,Jaipur,Student,534,0,18,Afternoon,UPI,1,1
+672,Delhi,Student,1371,20,24,Morning,Card,0,1
+673,Bangalore,Student,1178,50,40,Evening,UPI,1,1
+674,Pune,Student,545,20,12,Night,UPI,1,1
+675,Pune,Homemaker,565,20,14,Afternoon,Card,1,1
+676,Bangalore,Student,1025,40,59,Morning,COD,1,1
+677,Bangalore,Homemaker,1321,50,44,Morning,COD,0,0
+678,Mumbai,Student,1212,50,35,Morning,COD,1,1
+679,Mumbai,Student,746,40,35,Evening,Card,1,0
+680,Jaipur,Homemaker,261,60,43,Afternoon,Card,1,0
+681,Delhi,Student,518,50,54,Afternoon,Card,1,0
+682,Mumbai,Student,1079,50,55,Afternoon,Card,0,0
+683,Pune,Homemaker,403,0,17,Night,COD,1,1
+684,Bangalore,Homemaker,1197,50,20,Night,COD,1,0
+685,Pune,Working Professional,1308,60,19,Afternoon,UPI,0,1
+686,Mumbai,Working Professional,780,30,56,Night,Card,0,0
+687,Pune,Student,157,50,58,Evening,UPI,1,0
+688,Bangalore,Homemaker,161,50,41,Afternoon,UPI,1,0
+689,Bangalore,Student,1381,50,10,Afternoon,COD,1,1
+690,Delhi,Student,250,20,19,Morning,COD,1,0
+691,Mumbai,Homemaker,1333,50,29,Evening,UPI,0,0
+692,Pune,Student,732,50,52,Afternoon,Card,1,1
+693,Mumbai,Working Professional,811,30,34,Morning,Card,0,1
+694,Pune,Student,712,30,43,Night,COD,0,1
+695,Delhi,Student,373,50,56,Morning,Card,1,0
+696,Jaipur,Working Professional,1226,50,49,Evening,UPI,1,0
+697,Bangalore,Working Professional,518,50,24,Evening,UPI,0,0
+698,Bangalore,Homemaker,391,60,23,Night,Card,0,0
+699,Delhi,Homemaker,584,0,50,Afternoon,COD,1,1
+700,Mumbai,Working Professional,764,50,45,Evening,UPI,0,0
+701,Jaipur,Working Professional,1315,50,11,Afternoon,UPI,1,1
+702,Bangalore,Working Professional,222,60,18,Night,UPI,1,1
+703,Delhi,Working Professional,1097,40,57,Morning,COD,1,1
+704,Jaipur,Homemaker,1247,0,23,Evening,Card,0,1
+705,Jaipur,Student,844,40,50,Afternoon,COD,1,0
+706,Mumbai,Working Professional,794,60,12,Evening,Card,0,1
+707,Pune,Working Professional,1075,30,23,Evening,UPI,0,1
+708,Mumbai,Student,339,40,42,Morning,Card,0,0
+709,Bangalore,Homemaker,1222,30,59,Evening,UPI,0,1
+710,Delhi,Homemaker,421,20,56,Morning,Card,1,1
+711,Delhi,Student,158,30,12,Morning,Card,1,1
+712,Mumbai,Homemaker,1499,60,29,Morning,COD,1,1
+713,Pune,Working Professional,560,20,28,Evening,COD,1,1
+714,Mumbai,Working Professional,455,20,27,Morning,UPI,0,0
+715,Jaipur,Homemaker,802,30,19,Evening,COD,0,0
+716,Jaipur,Homemaker,843,50,38,Morning,UPI,0,0
+717,Mumbai,Student,935,0,15,Night,Card,0,1
+718,Delhi,Homemaker,1063,50,32,Evening,Card,0,1
+719,Delhi,Student,1103,50,18,Morning,COD,1,0
+720,Jaipur,Homemaker,1469,60,59,Night,Card,0,1
+721,Pune,Homemaker,678,30,35,Afternoon,COD,1,1
+722,Jaipur,Working Professional,1148,0,14,Night,UPI,1,1
+723,Pune,Working Professional,863,50,46,Afternoon,COD,0,0
+724,Mumbai,Working Professional,1288,60,14,Evening,COD,1,1
+725,Bangalore,Student,1421,20,45,Afternoon,Card,1,0
+726,Pune,Homemaker,1360,40,60,Night,COD,1,1
+727,Pune,Student,309,60,55,Night,UPI,1,0
+728,Mumbai,Working Professional,510,30,35,Morning,COD,0,1
+729,Delhi,Working Professional,820,40,51,Morning,UPI,0,1
+730,Delhi,Homemaker,150,20,52,Afternoon,Card,1,1
+731,Delhi,Working Professional,550,20,53,Evening,Card,1,1
+732,Bangalore,Homemaker,855,0,47,Morning,COD,1,1
+733,Jaipur,Student,906,50,13,Morning,COD,1,0
+734,Jaipur,Student,631,40,54,Night,COD,1,1
+735,Bangalore,Working Professional,1041,50,23,Afternoon,Card,0,0
+736,Bangalore,Working Professional,1004,20,28,Afternoon,UPI,0,0
+737,Mumbai,Student,1146,60,37,Afternoon,UPI,0,1
+738,Bangalore,Working Professional,1387,40,49,Afternoon,Card,1,1
+739,Bangalore,Working Professional,877,20,21,Night,COD,0,1
+740,Pune,Homemaker,1177,30,36,Evening,UPI,0,1
+741,Jaipur,Student,1338,40,54,Morning,UPI,1,0
+742,Mumbai,Homemaker,1399,0,25,Night,COD,0,1
+743,Delhi,Homemaker,789,50,13,Evening,COD,0,1
+744,Delhi,Working Professional,1325,60,31,Night,Card,1,0
+745,Mumbai,Homemaker,1373,60,29,Evening,UPI,1,1
+746,Delhi,Student,1494,30,57,Morning,Card,1,0
+747,Delhi,Student,719,30,18,Evening,Card,1,0
+748,Mumbai,Homemaker,507,50,57,Afternoon,COD,1,0
+749,Pune,Working Professional,633,40,21,Morning,Card,0,1
+750,Delhi,Student,1165,40,59,Night,UPI,1,0
+751,Pune,Student,1333,60,32,Morning,COD,1,1
+752,Mumbai,Student,493,40,35,Night,Card,1,1
+753,Delhi,Student,927,60,55,Night,Card,1,0
+754,Bangalore,Student,741,40,34,Evening,COD,0,0
+755,Delhi,Homemaker,874,40,49,Evening,Card,1,0
+756,Mumbai,Working Professional,1490,50,35,Night,COD,0,1
+757,Delhi,Student,1214,30,53,Afternoon,Card,0,1
+758,Mumbai,Student,992,0,43,Morning,COD,1,1
+759,Jaipur,Working Professional,545,0,11,Morning,UPI,0,1
+760,Mumbai,Homemaker,395,0,48,Afternoon,Card,0,1
+761,Pune,Working Professional,753,40,52,Morning,COD,1,1
+762,Jaipur,Working Professional,812,30,20,Morning,Card,0,1
+763,Jaipur,Student,678,30,21,Night,UPI,1,1
+764,Pune,Homemaker,954,20,51,Night,UPI,0,1
+765,Bangalore,Student,1407,60,16,Night,COD,1,0
+766,Mumbai,Student,1320,60,26,Night,UPI,1,0
+767,Mumbai,Student,949,30,19,Evening,Card,0,1
+768,Bangalore,Working Professional,1043,40,56,Morning,COD,0,0
+769,Bangalore,Student,1311,50,32,Evening,COD,1,1
+770,Mumbai,Working Professional,1244,30,15,Night,Card,0,0
+771,Mumbai,Working Professional,541,30,54,Night,UPI,1,1
+772,Bangalore,Homemaker,538,20,12,Afternoon,UPI,0,1
+773,Mumbai,Homemaker,1467,30,41,Night,UPI,0,0
+774,Jaipur,Homemaker,237,40,17,Afternoon,COD,1,1
+775,Delhi,Student,1336,20,14,Morning,COD,0,1
+776,Mumbai,Working Professional,1416,0,25,Afternoon,UPI,0,1
+777,Jaipur,Student,1084,50,20,Morning,UPI,0,0
+778,Delhi,Student,279,20,37,Evening,COD,1,1
+779,Delhi,Homemaker,431,30,60,Afternoon,UPI,0,0
+780,Mumbai,Working Professional,439,40,20,Evening,COD,0,0
+781,Delhi,Student,423,0,60,Night,UPI,0,1
+782,Mumbai,Student,164,20,15,Evening,Card,1,1
+783,Pune,Student,1460,30,43,Night,Card,0,1
+784,Delhi,Homemaker,227,50,21,Night,COD,0,1
+785,Jaipur,Working Professional,1007,0,45,Afternoon,UPI,0,1
+786,Mumbai,Homemaker,891,50,42,Afternoon,Card,0,0
+787,Pune,Student,455,60,40,Night,UPI,0,0
+788,Mumbai,Student,1470,30,28,Afternoon,Card,1,1
+789,Bangalore,Student,363,60,13,Afternoon,UPI,0,0
+790,Mumbai,Student,631,60,38,Evening,Card,0,1
+791,Jaipur,Student,375,30,24,Morning,UPI,1,1
+792,Bangalore,Student,300,40,47,Night,UPI,1,0
+793,Delhi,Working Professional,514,40,33,Afternoon,Card,0,1
+794,Jaipur,Student,837,20,12,Morning,Card,0,0
+795,Bangalore,Working Professional,1006,20,58,Evening,UPI,1,1
+796,Delhi,Student,1333,50,24,Morning,Card,1,1
+797,Pune,Homemaker,1119,40,27,Morning,COD,1,1
+798,Pune,Student,820,40,47,Afternoon,COD,0,1
+799,Mumbai,Working Professional,240,0,40,Morning,Card,1,1
+800,Mumbai,Working Professional,1164,20,15,Morning,COD,1,1
+801,Pune,Working Professional,755,20,51,Morning,UPI,1,1
+802,Pune,Homemaker,1090,50,57,Morning,Card,1,1
+803,Bangalore,Student,908,60,39,Morning,COD,0,0
+804,Jaipur,Homemaker,216,30,37,Evening,COD,0,1
+805,Mumbai,Homemaker,837,60,13,Evening,UPI,0,0
+806,Bangalore,Homemaker,233,30,33,Afternoon,COD,0,1
+807,Pune,Student,835,20,44,Morning,COD,1,1
+808,Delhi,Homemaker,579,60,58,Afternoon,Card,1,1
+809,Delhi,Homemaker,1016,30,13,Morning,Card,1,1
+810,Delhi,Homemaker,401,40,55,Evening,Card,1,1
+811,Mumbai,Student,1087,0,15,Night,UPI,1,1
+812,Mumbai,Student,487,30,17,Afternoon,Card,0,1
+813,Delhi,Homemaker,196,30,36,Afternoon,Card,1,1
+814,Mumbai,Working Professional,537,0,11,Afternoon,COD,1,1
+815,Jaipur,Homemaker,1473,30,41,Night,Card,1,1
+816,Jaipur,Student,682,20,40,Evening,Card,0,0
+817,Jaipur,Working Professional,490,50,20,Evening,UPI,0,1
+818,Pune,Student,637,0,12,Evening,COD,0,1
+819,Jaipur,Student,570,50,55,Morning,COD,1,1
+820,Pune,Working Professional,1068,50,20,Evening,UPI,0,0
+821,Bangalore,Student,1088,30,19,Morning,COD,1,1
+822,Jaipur,Working Professional,743,50,52,Afternoon,COD,1,0
+823,Mumbai,Homemaker,1130,0,18,Morning,Card,0,1
+824,Pune,Working Professional,881,0,30,Morning,COD,0,1
+825,Pune,Working Professional,550,0,15,Night,COD,0,1
+826,Bangalore,Student,1154,30,48,Morning,COD,1,1
+827,Bangalore,Working Professional,940,30,10,Evening,Card,1,1
+828,Bangalore,Homemaker,329,20,56,Night,COD,1,1
+829,Jaipur,Student,1018,60,36,Afternoon,COD,0,0
+830,Jaipur,Working Professional,1225,30,14,Night,UPI,0,1
+831,Jaipur,Working Professional,508,50,39,Afternoon,UPI,0,1
+832,Jaipur,Homemaker,1154,0,29,Evening,Card,1,1
+833,Mumbai,Student,687,30,50,Night,UPI,1,0
+834,Bangalore,Homemaker,1470,20,11,Morning,Card,1,1
+835,Mumbai,Homemaker,890,50,40,Night,Card,1,1
+836,Mumbai,Working Professional,1199,60,46,Morning,Card,0,0
+837,Pune,Working Professional,1094,60,18,Evening,UPI,0,0
+838,Bangalore,Homemaker,879,0,28,Evening,COD,0,1
+839,Pune,Student,1376,20,44,Evening,Card,1,1
+840,Jaipur,Student,1244,50,32,Afternoon,UPI,0,0
+841,Jaipur,Working Professional,993,30,20,Morning,UPI,0,1
+842,Pune,Homemaker,1406,60,43,Morning,Card,1,1
+843,Mumbai,Student,185,40,32,Evening,COD,1,0
+844,Bangalore,Homemaker,1221,30,21,Evening,UPI,0,0
+845,Pune,Homemaker,614,30,18,Afternoon,UPI,0,1
+846,Mumbai,Student,188,40,58,Night,UPI,0,0
+847,Delhi,Homemaker,271,40,17,Evening,UPI,0,0
+848,Mumbai,Student,403,50,23,Afternoon,UPI,1,0
+849,Pune,Homemaker,718,50,32,Evening,UPI,0,0
+850,Mumbai,Student,1334,0,43,Afternoon,COD,0,1
+851,Pune,Homemaker,158,60,16,Afternoon,COD,1,1
+852,Delhi,Student,1050,60,16,Afternoon,Card,1,1
+853,Delhi,Student,984,0,58,Evening,UPI,1,0
+854,Pune,Working Professional,889,60,28,Morning,UPI,1,1
+855,Bangalore,Working Professional,1085,50,57,Evening,COD,1,0
+856,Bangalore,Working Professional,1026,20,14,Night,COD,1,1
+857,Bangalore,Homemaker,365,40,38,Morning,UPI,0,0
+858,Delhi,Student,495,0,33,Afternoon,Card,0,1
+859,Bangalore,Student,626,40,56,Night,Card,1,1
+860,Bangalore,Working Professional,1124,60,48,Night,Card,1,0
+861,Bangalore,Student,400,30,41,Night,UPI,0,0
+862,Mumbai,Student,1170,60,11,Afternoon,Card,1,0
+863,Delhi,Homemaker,347,0,52,Night,Card,0,0
+864,Bangalore,Working Professional,1183,30,44,Evening,COD,0,1
+865,Mumbai,Working Professional,393,40,38,Evening,Card,1,1
+866,Mumbai,Student,1290,60,59,Evening,COD,0,0
+867,Pune,Working Professional,946,40,58,Morning,COD,1,1
+868,Delhi,Homemaker,1112,40,45,Afternoon,COD,0,0
+869,Bangalore,Homemaker,923,50,53,Evening,Card,1,0
+870,Delhi,Student,412,30,32,Morning,COD,1,1
+871,Bangalore,Working Professional,881,40,32,Morning,COD,0,0
+872,Jaipur,Homemaker,323,60,14,Evening,UPI,1,0
+873,Delhi,Working Professional,226,40,52,Night,COD,1,0
+874,Bangalore,Homemaker,195,30,34,Night,Card,0,1
+875,Mumbai,Homemaker,571,30,41,Evening,UPI,1,1
+876,Bangalore,Student,1167,60,60,Morning,COD,0,0
+877,Mumbai,Working Professional,1324,40,24,Morning,COD,0,1
+878,Jaipur,Student,1310,50,40,Night,UPI,1,1
+879,Jaipur,Homemaker,764,40,52,Evening,UPI,1,0
+880,Delhi,Homemaker,1078,60,58,Afternoon,UPI,0,0
+881,Pune,Homemaker,1107,30,50,Night,COD,0,1
+882,Jaipur,Working Professional,452,20,19,Evening,Card,1,1
+883,Mumbai,Homemaker,566,40,27,Evening,COD,0,0
+884,Delhi,Student,981,20,17,Afternoon,UPI,0,0
+885,Jaipur,Working Professional,1144,50,37,Night,COD,0,0
+886,Jaipur,Student,209,30,60,Evening,COD,0,1
+887,Mumbai,Homemaker,1145,0,13,Morning,Card,1,1
+888,Bangalore,Working Professional,1496,0,35,Afternoon,UPI,0,1
+889,Delhi,Student,1218,60,47,Evening,Card,0,0
+890,Mumbai,Working Professional,824,50,57,Night,COD,0,1
+891,Pune,Student,368,20,23,Evening,Card,1,1
+892,Delhi,Student,1154,50,33,Morning,Card,1,1
+893,Pune,Working Professional,446,30,40,Evening,Card,0,1
+894,Delhi,Student,261,60,60,Afternoon,Card,1,0
+895,Jaipur,Homemaker,399,50,25,Night,Card,0,1
+896,Bangalore,Working Professional,766,0,58,Afternoon,Card,0,1
+897,Pune,Working Professional,1443,30,59,Night,UPI,1,1
+898,Bangalore,Working Professional,995,30,55,Night,UPI,0,1
+899,Delhi,Student,870,40,48,Evening,Card,0,1
+900,Pune,Homemaker,1058,60,18,Morning,Card,0,1
+901,Jaipur,Homemaker,318,0,20,Afternoon,COD,0,1
+902,Bangalore,Working Professional,1074,40,57,Afternoon,Card,0,1
+903,Jaipur,Working Professional,556,0,36,Evening,UPI,1,1
+904,Delhi,Student,192,0,45,Afternoon,UPI,1,0
+905,Pune,Student,971,50,37,Evening,UPI,0,1
+906,Pune,Homemaker,390,0,55,Night,Card,1,0
+907,Pune,Student,695,30,57,Night,Card,0,0
+908,Pune,Homemaker,591,30,56,Afternoon,Card,0,1
+909,Pune,Student,744,30,25,Night,UPI,1,1
+910,Bangalore,Student,171,40,18,Evening,COD,1,1
+911,Bangalore,Homemaker,1016,60,48,Evening,UPI,0,0
+912,Mumbai,Working Professional,630,40,32,Morning,UPI,1,1
+913,Bangalore,Working Professional,958,60,33,Afternoon,COD,0,1
+914,Jaipur,Student,1181,40,31,Night,UPI,0,0
+915,Delhi,Working Professional,440,30,17,Evening,UPI,0,1
+916,Jaipur,Homemaker,888,40,28,Evening,COD,1,1
+917,Bangalore,Student,796,60,41,Afternoon,COD,1,0
+918,Pune,Student,620,20,12,Night,Card,0,1
+919,Bangalore,Student,1163,0,38,Evening,COD,1,1
+920,Mumbai,Homemaker,453,0,32,Morning,UPI,1,1
+921,Pune,Homemaker,1191,30,46,Afternoon,COD,0,1
+922,Delhi,Student,1002,0,25,Night,COD,0,1
+923,Mumbai,Working Professional,399,40,33,Morning,Card,0,0
+924,Bangalore,Homemaker,1500,40,39,Evening,COD,0,0
+925,Mumbai,Homemaker,1424,40,30,Afternoon,UPI,0,1
+926,Jaipur,Working Professional,263,60,14,Night,UPI,1,0
+927,Pune,Working Professional,332,0,23,Afternoon,Card,1,1
+928,Pune,Student,761,40,37,Evening,COD,0,0
+929,Mumbai,Working Professional,1199,20,41,Night,Card,1,1
+930,Delhi,Working Professional,334,40,33,Afternoon,Card,1,0
+931,Delhi,Working Professional,1099,60,24,Afternoon,Card,0,0
+932,Bangalore,Student,1128,30,19,Afternoon,COD,1,1
+933,Delhi,Working Professional,755,50,13,Morning,UPI,0,0
+934,Bangalore,Student,1101,60,56,Evening,Card,1,1
+935,Delhi,Student,383,60,52,Night,UPI,0,0
+936,Mumbai,Student,1002,60,29,Evening,COD,1,1
+937,Bangalore,Homemaker,692,30,21,Afternoon,UPI,0,1
+938,Delhi,Working Professional,367,40,44,Morning,UPI,1,0
+939,Pune,Homemaker,1127,40,54,Night,COD,1,0
+940,Delhi,Working Professional,958,30,15,Afternoon,UPI,0,0
+941,Mumbai,Homemaker,535,0,23,Night,COD,0,1
+942,Bangalore,Homemaker,1253,20,15,Evening,Card,0,1
+943,Mumbai,Student,490,20,57,Night,Card,1,0
+944,Bangalore,Homemaker,646,20,28,Night,UPI,1,0
+945,Bangalore,Working Professional,1165,60,47,Evening,UPI,1,0
+946,Delhi,Homemaker,1402,60,41,Afternoon,COD,0,0
+947,Bangalore,Homemaker,796,50,14,Evening,COD,1,1
+948,Mumbai,Working Professional,1425,60,32,Night,COD,1,0
+949,Jaipur,Homemaker,543,40,32,Night,UPI,0,1
+950,Jaipur,Homemaker,1495,40,18,Evening,COD,1,1
+951,Jaipur,Working Professional,481,50,23,Evening,COD,0,1
+952,Pune,Student,558,20,48,Night,UPI,1,1
+953,Bangalore,Working Professional,630,20,45,Morning,UPI,1,1
+954,Jaipur,Homemaker,474,20,42,Morning,UPI,1,1
+955,Delhi,Student,397,50,24,Night,Card,1,1
+956,Mumbai,Homemaker,697,20,54,Morning,COD,0,1
+957,Bangalore,Working Professional,377,0,60,Morning,COD,0,1
+958,Pune,Homemaker,391,20,33,Afternoon,COD,1,1
+959,Delhi,Working Professional,353,20,51,Evening,Card,0,0
+960,Pune,Working Professional,1001,0,25,Night,Card,1,1
+961,Mumbai,Working Professional,912,60,58,Night,Card,0,0
+962,Delhi,Working Professional,617,20,37,Night,Card,1,1
+963,Delhi,Homemaker,890,0,38,Afternoon,UPI,0,0
+964,Jaipur,Working Professional,486,40,13,Night,UPI,0,1
+965,Mumbai,Homemaker,1214,30,36,Night,COD,1,1
+966,Jaipur,Working Professional,166,30,43,Afternoon,COD,1,1
+967,Pune,Homemaker,1428,50,51,Night,COD,1,1
+968,Bangalore,Student,767,0,12,Evening,Card,0,1
+969,Delhi,Working Professional,587,0,42,Evening,COD,1,1
+970,Pune,Student,207,50,47,Evening,UPI,1,1
+971,Delhi,Student,272,30,26,Evening,UPI,0,1
+972,Mumbai,Working Professional,760,50,57,Morning,Card,1,1
+973,Delhi,Homemaker,1435,60,44,Afternoon,Card,1,0
+974,Delhi,Homemaker,436,60,34,Afternoon,UPI,1,1
+975,Pune,Working Professional,1080,0,19,Night,Card,0,0
+976,Bangalore,Student,1125,20,38,Morning,Card,1,1
+977,Delhi,Working Professional,690,50,41,Night,Card,1,1
+978,Bangalore,Student,445,50,18,Night,COD,1,0
+979,Delhi,Homemaker,391,60,23,Night,Card,0,1
+980,Delhi,Working Professional,393,50,36,Morning,UPI,1,1
+981,Mumbai,Homemaker,463,0,33,Evening,Card,1,1
+982,Mumbai,Student,441,50,36,Morning,Card,1,0
+983,Bangalore,Student,400,50,32,Morning,UPI,1,1
+984,Jaipur,Homemaker,1076,30,60,Night,Card,0,1
+985,Delhi,Homemaker,1093,40,52,Night,UPI,1,0
+986,Delhi,Homemaker,1427,40,34,Afternoon,Card,1,1
+987,Bangalore,Homemaker,718,60,15,Afternoon,COD,0,1
+988,Jaipur,Homemaker,1471,0,51,Morning,UPI,0,1
+989,Delhi,Student,1124,50,11,Morning,COD,0,1
+990,Jaipur,Student,652,60,47,Night,UPI,1,0
+991,Mumbai,Working Professional,197,30,37,Afternoon,Card,0,1
+992,Jaipur,Working Professional,676,0,17,Morning,COD,0,1
+993,Pune,Working Professional,333,20,29,Night,COD,0,0
+994,Jaipur,Student,205,60,13,Evening,Card,0,0
+995,Bangalore,Working Professional,678,40,17,Morning,UPI,0,1
+996,Delhi,Student,1159,50,58,Night,UPI,1,0
+997,Bangalore,Homemaker,983,0,40,Morning,Card,0,1
+998,Mumbai,Working Professional,1284,50,53,Morning,UPI,0,0
+999,Bangalore,Working Professional,321,60,42,Afternoon,UPI,1,0
+1000,Pune,Student,1250,40,45,Night,UPI,0,0
